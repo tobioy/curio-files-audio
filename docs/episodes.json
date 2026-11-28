@@ -2366,5 +2366,79 @@
       }
     ],
     "bytes": 4309202
+  },
+  {
+    "date": "2026-11-28",
+    "label": "Saturday, November 28",
+    "facts_used": [
+      "ea_nasir_complaint_tablet",
+      "starfish_stomach_eversion",
+      "michelangelo_fake_cupid_forgery",
+      "radium_girls_dial_painters"
+    ],
+    "script": "There is a very specific kind of confidence it takes to go all in on a bad idea, and history keeps handing us case studies. Start in ancient Ur, around 1750 BC, where a copper buyer named Nanni is having the worst day of his Bronze Age life. He ordered good copper ingots from a trader called Ea nasir. He got garbage, low grade, insulting garbage, and his own messenger got mocked for complaining about it. So Nanni does what any of us would do, he writes a furious letter, except he carves it into wet clay with a stylus, because that is how you send a strongly worded email in Mesopotamia. The tablet survives nearly four thousand years later, sitting in the British Museum, and it reads exactly like a one star review, petty, specific, and absolutely unwilling to let it go. Ea nasir, wherever his soul ended up, is now internet famous for being bad at his job.\n\nNow slide the timeline forward about three thousand years and cross the Mediterranean, where a young, broke, extremely talented sculptor named Michelangelo decides honesty is for people with less talent. He carves a sleeping cupid, then treats it and buries it to age it artificially, and sells it through a dealer as a genuine Roman antique. It lands in the hands of Cardinal Riario, who eventually figures out he has been had and demands his money back. But here is the twist, the cardinal is so impressed by the skill of the fake that instead of ruining the kid, he brings him to Rome. The forgery that was supposed to con a cardinal ends up launching one of the most famous art careers in human history. Sometimes the scam is the resume.\n\nMeanwhile, under the ocean, a starfish is committing to a bit that makes both of those stories look restrained. It finds a clam or a mussel clamped shut tight, too big to swallow, and instead of giving up, it does the unthinkable, it pushes its own stomach out through its mouth, drapes it over the prey, and digests the animal right there in the open water before slurping the liquefied results back inside its own body. No teeth, no chewing, just turning yourself inside out because the meal is worth it. Commitment, as a survival strategy.\n\nAnd then there is the darkest version of all in confidence, the one with no happy twist. In the 1920s, young women were hired at factories to paint watch and clock dials with glowing radium paint, and to keep a fine point on their brushes, supervisors told them to shape the bristles between their lips. Lip, dip, paint, over and over, thousands of times a shift, these women were told the glowing stuff was harmless, even fun, some painted their nails and teeth with it as a party trick. It was not harmless. Years later their jaws crumbled, their bones turned brittle and cancerous, and a group of them sued their employer, a case that became a landmark in American labor and health law. Their bravery in that courtroom forced real safety standards into existence, but it came at a cost nobody should have had to pay for a paycheck and a false smile from management.\n\nFour stories, four kinds of commitment, a scammed buyer who refused to shut up, a con artist whose forgery was too good to stay a secret, a sea creature that digests with its guts hanging out, and workers who trusted the wrong people with their own bodies. Going all in can make you immortal in a museum case, launch a legend, or just get you dinner. It can also get you killed, and history keeps the receipts either way. New file Monday, Wednesday, Saturday.",
+    "cases": [
+      {
+        "no": "CF-001",
+        "tag": "History",
+        "q": "Around 1750 BC, a Mesopotamian trader named Ea nasir received what is now called the world's oldest known what, written in cuneiform?",
+        "options": [
+          "Customer complaint",
+          "Love poem",
+          "Tax receipt",
+          "Wedding invitation"
+        ],
+        "correct": 0,
+        "revealTitle": "Case notes",
+        "revealText": "A buyer named Nanni accused trader Ea nasir of selling him substandard copper and insulting his messenger, so he carved a furious complaint into clay around 1750 BC. The tablet survives in the British Museum and now functions as the internet's oldest one star review.",
+        "source": "British Museum, Ea-nasir complaint tablet"
+      },
+      {
+        "no": "CF-002",
+        "tag": "Science",
+        "q": "How do many starfish eat prey too large to swallow whole, like clams?",
+        "options": [
+          "They push their own stomach out onto the prey",
+          "They chew with hidden jaw plates",
+          "They spit digestive acid from a distance",
+          "They swallow the shell and vomit it back out"
+        ],
+        "correct": 0,
+        "revealTitle": "Case notes",
+        "revealText": "Starfish pry open a shell just slightly, then evert their stomach through their mouth and into the gap, digesting the soft tissue externally before pulling the liquefied meal back inside. It is eating with your organs outside your body, for efficiency.",
+        "source": "Smithsonian Ocean, Starfish and Sea Stars"
+      },
+      {
+        "no": "CF-003",
+        "tag": "Art",
+        "q": "As a young, unknown sculptor, what did Michelangelo fake to con a cardinal into thinking it was an ancient Roman relic?",
+        "options": [
+          "A sleeping cupid statue",
+          "A bronze coin hoard",
+          "A fresco fragment",
+          "A marble bust of Caesar"
+        ],
+        "correct": 0,
+        "revealTitle": "Case notes",
+        "revealText": "Michelangelo carved a sleeping cupid, artificially aged it, and sold it through a dealer as genuine antiquity to Cardinal Riario. The cardinal demanded a refund once he learned the truth, but was impressed enough by the craftsmanship that he invited Michelangelo to Rome, launching his career.",
+        "source": "Giorgio Vasari, Lives of the Artists"
+      },
+      {
+        "no": "CF-004",
+        "tag": "History and Science",
+        "q": "In 1920s American factories, what deadly habit were radium dial painters instructed to use to keep a fine point on their brushes?",
+        "options": [
+          "Pointing the brush tip with their lips",
+          "Soaking brushes in alcohol between strokes",
+          "Using tiny metal tips instead of bristles",
+          "Dipping brushes in water constantly"
+        ],
+        "correct": 0,
+        "revealTitle": "Case notes",
+        "revealText": "Dial painters at factories such as US Radium were told to shape their brushes by placing the tip between their lips, ingesting radium with every glowing numeral they painted. Many later developed jaw necrosis and bone cancer, and their lawsuit became a landmark case in American workplace safety law.",
+        "source": "Kate Moore, The Radium Girls"
+      }
+    ],
+    "bytes": 4350998
   }
 ]
