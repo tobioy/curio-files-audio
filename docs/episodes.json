@@ -2440,5 +2440,79 @@
       }
     ],
     "bytes": 4350998
+  },
+  {
+    "date": "2026-11-30",
+    "label": "Monday, November 30",
+    "facts_used": [
+      "tulip_mania_1637",
+      "wood_frog_freezing_dormancy",
+      "caravaggio_murder_exile",
+      "hippo_red_sweat_secretion"
+    ],
+    "script": "In the winter of 1636, a Dutchman could trade a single tulip bulb for a house on an Amsterdam canal. Not a flower. Not even a bloom, just a lumpy brown bulb sitting in a sack, a promise of color that hadn't happened yet. The Semper Augustus variety, streaked red and white by a virus nobody understood at the time, became the most expensive organic object in Europe, traded on paper contracts in taverns by people who'd never seen the actual flower. Then, in February 1637, buyers simply stopped showing up to a bulb auction in Haarlem. No crash, no crisis, just silence where demand used to be. Fortunes evaporated between one Tuesday and the next. Humans, it turns out, will go collectively insane over almost anything if you let them believe the insanity is actually an investment strategy.\n\nNature runs its own version of extreme commitment, except it usually comes with a survival plan attached. Take the wood frog, a small brown amphibian that spends the Canadian and American winters doing something that should kill it outright. Its body builds up glucose like antifreeze, ice crystals form between its cells instead of inside them, its heart stops beating, and it essentially becomes a frog-shaped block in the leaf litter. Biologist Jon Costanzo at Miami University has spent decades documenting this, watching frogs with zero heartbeat and zero breath sit frozen for months, then thaw in spring and just hop off like nothing happened. No tulip bulb ever recovered its value that fast.\n\nCaravaggio didn't freeze, he combusted. In 1606, during a brawl in Rome, possibly over a disputed tennis match, possibly over something messier, he killed a man named Ranuccio Tomassoni. A bounty went on his head, the kind where anyone could legally end him and collect payment for proof. So he ran, first to Naples, then Malta, then Sicily, painting some of his darkest and most urgent work while actively hiding from people hired to murder him. The brushwork doesn't slow down, if anything it gets rawer, shadows swallowing more of the canvas like the painter knew he was running out of time to use it. He died at 38 before a pardon could catch up to him, which is its own kind of tragic punchline.\n\nAnd then there's the hippopotamus, wading through its river looking smug and ordinary, until its skin starts oozing a reddish fluid that looks disturbingly like it's sweating blood. It isn't blood. Japanese researchers, publishing in Nature in 2004, identified the pigments responsible, named them hipposudoric acid and norhipposudoric acid, and found the secretion does two jobs at once. It blocks UV rays like a built-in sunscreen, and it fights off bacteria like a topical antibiotic, which matters a great deal when you spend your life in murky water getting bitten by other hippos. The hippo didn't invent this through panic or ambition, it just evolved a multitasking skin fluid and went about its day looking unbothered.\n\nLine them up and you get four different relationships with disaster. The Dutch chased a market that was never real and lost everything when the spell broke. The wood frog embraces a death-like state on purpose because it knows exactly how to come back. Caravaggio kept creating while actively fleeing his own execution, outrunning consequences with a paintbrush in hand. The hippo just quietly manufactures its own protection and never has to think about any of it. Mania, dormancy, flight, and biology, four completely different survival strategies, and only one of them involves actual blood.\n\nNew file Monday, Wednesday, Saturday.",
+    "cases": [
+      {
+        "no": "CF-001",
+        "tag": "History",
+        "q": "During the Dutch tulip mania of 1637, a single rare bulb could reportedly be traded for what?",
+        "options": [
+          "A house on an Amsterdam canal",
+          "A loaf of bread",
+          "A warship",
+          "A barrel of herring"
+        ],
+        "correct": 0,
+        "revealTitle": "Case notes",
+        "revealText": "At the market's peak, Semper Augustus bulbs changed hands for sums rivaling prime Amsterdam real estate. In February 1637, buyers simply stopped bidding at a Haarlem auction and the whole market collapsed within weeks.",
+        "source": "Mike Dash, Tulipomania"
+      },
+      {
+        "no": "CF-002",
+        "tag": "Science",
+        "q": "Which frog species can freeze solid, stopping its heart entirely for the winter, then thaw out alive in spring?",
+        "options": [
+          "Goliath frog",
+          "Poison dart frog",
+          "Wood frog",
+          "Bullfrog"
+        ],
+        "correct": 2,
+        "revealTitle": "Case notes",
+        "revealText": "Wood frogs load their cells with glucose that acts like antifreeze, letting ice form between cells rather than inside them. Researchers like Jon Costanzo have documented frogs with no heartbeat and no breath surviving months in this frozen state.",
+        "source": "Jon Costanzo, Journal of Experimental Biology research"
+      },
+      {
+        "no": "CF-003",
+        "tag": "Art",
+        "q": "Which Baroque painter fled Rome with a death sentence after killing a man in a brawl, and kept painting while on the run?",
+        "options": [
+          "Rubens",
+          "Titian",
+          "Rembrandt",
+          "Caravaggio"
+        ],
+        "correct": 3,
+        "revealTitle": "Case notes",
+        "revealText": "Caravaggio killed Ranuccio Tomassoni in 1606 and spent his final years fleeing through Naples, Malta, and Sicily with a bounty on his head. He died at 38, just before a pardon could reach him.",
+        "source": "Andrew Graham-Dixon, Caravaggio: A Life Sacred and Profane"
+      },
+      {
+        "no": "CF-004",
+        "tag": "Science",
+        "q": "Hippos appear to sweat a reddish fluid that is not blood but serves what dual purpose?",
+        "options": [
+          "Sunscreen and antibiotic",
+          "Camouflage and lubricant",
+          "Cooling and pheromone",
+          "Insect repellent and glue"
+        ],
+        "correct": 0,
+        "revealTitle": "Case notes",
+        "revealText": "The secretion contains pigments called hipposudoric acid and norhipposudoric acid, which block UV light and fight bacteria at once. Researchers identified and named these compounds in a 2004 study published in Nature.",
+        "source": "Hashimoto et al, Nature, 2004"
+      }
+    ],
+    "bytes": 4401989
   }
 ]
