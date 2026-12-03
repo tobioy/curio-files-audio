@@ -2514,5 +2514,79 @@
       }
     ],
     "bytes": 4401989
+  },
+  {
+    "date": "2026-12-03",
+    "label": "Thursday, December 3",
+    "facts_used": [
+      "great_emu_war_1932",
+      "tardigrade_space_vacuum_survival_2007",
+      "ghent_altarpiece_just_judges_theft_1934",
+      "judge_crater_disappearance_1930"
+    ],
+    "script": "Some things vanish quietly. A sock, a set of keys. And then there are the vanishings that leave a hole shaped exactly like the thing that was lost, a hole people keep poking at for decades because the not knowing is worse than the losing.\n\nStart in Belgium, 1934, inside Saint Bavo's Cathedral in Ghent. Jan van Eyck's altarpiece, finished a century before Columbus sailed, is one of the most studied paintings on earth, twelve panels of oil paint so precise you can count the threads in a mitre. One night a thief, maybe a stockbroker named Arsene Goedertier who confessed on his deathbed and then died before finishing the sentence, lifts one panel clean off its hinges. The Just Judges, a row of robed men on horseback riding toward the Lamb of God. He leaves a ransom note. The ransom is never paid properly, the panel never resurfaces, and today a careful copy hangs in its place while restorers and detectives and true crime podcasters still argue about where the real one is buried. Possibly under a square in Ghent. Nobody has dug deep enough to find out.\n\nAcross the ocean, four years earlier, a different kind of panel goes missing. Judge Joseph Crater, a well dressed, well connected New York State Supreme Court judge with a taste for shady real estate deals, has dinner at a chophouse on West 45th Street, steps into a taxi on a warm August night in 1930, and is never seen again. No body, no note, no useful witness. The case stays open for literal decades, cops nickname him the missingest man in New York, and for a good stretch of the twentieth century Americans used his name as a verb, to pull a Crater meant to vanish on purpose and never look back. The mystery outlived the man by about ninety years before his file was finally closed, unsolved, in 1979.\n\nThen there is a vanishing that goes the other direction, a creature that disappears not from a room but from the needs of life itself. Tardigrades, those stubby eight legged micro bears you need a microscope to appreciate, can dry themselves out until their metabolism basically switches off, curling into a husk called a tun. In 2007 the European Space Agency strapped a batch of them to the outside of a satellite and sent them into raw space, no suit, no air, cosmic radiation hammering them for ten straight days. By every normal rule of biology they should have simply ceased to exist as living things. Instead scientists rehydrated them back on earth and found several alive, walking, and some went on to lay eggs that hatched. They had, for all practical purposes, un vanished.\n\nAnd then Australia, 1932, where the state decided to make twenty thousand emus disappear using military hardware. Soldiers armed with Lewis machine guns rolled into Western Australia's wheat belt to deal with birds trampling crops, under the command of a Major named Meredith. The emus, it turns out, scatter unpredictably, run twenty five miles an hour, and shrug off gunfire like it's weather. The army burned through ammunition, barely dented the population, and eventually retreated in what newspapers happily called a loss for the soldiers and a win for the birds. The emus did not vanish. The army's dignity did.\n\nLine these four up and you get a strange little lesson in what actually survives a disappearing act. A painted panel vanishes and becomes more famous for its absence than its presence ever made it. A judge vanishes and becomes a punchline for a whole country. A soldier's war plan vanishes into embarrassment. And a half millimeter long animal proves that sometimes the trick isn't staying put, it's knowing exactly how to come back.\n\nNew file Monday, Wednesday, Saturday.",
+    "cases": [
+      {
+        "no": "CF-001",
+        "tag": "History",
+        "q": "In 1932, Australian soldiers armed with machine guns were sent to cull emus trampling wheat crops in Western Australia. How did the Great Emu War actually go?",
+        "options": [
+          "The emus were wiped out within a day",
+          "The soldiers ran low on ammunition and the emus largely scattered and won",
+          "The emus were rounded up and tamed",
+          "Tanks were deployed and crushed the emu population"
+        ],
+        "correct": 1,
+        "revealTitle": "Case notes",
+        "revealText": "Major Meredith's troops fired thousands of rounds at scattering, fast moving emu flocks and barely made a dent. Newspapers at the time openly framed it as a defeat for the military, and the nickname Great Emu War stuck. Source, Australian War Memorial records.",
+        "source": "Australian War Memorial"
+      },
+      {
+        "no": "CF-002",
+        "tag": "Science",
+        "q": "In 2007, the European Space Agency exposed dehydrated tardigrades to the raw vacuum and radiation of open space for ten days. What happened to many of them?",
+        "options": [
+          "All died instantly from radiation",
+          "They disintegrated completely",
+          "Some survived, rehydrated, and some even reproduced back on Earth",
+          "They grew to several times their normal size"
+        ],
+        "correct": 2,
+        "revealTitle": "Case notes",
+        "revealText": "The TARDIS experiment on the FOTON M3 mission sent tun stage tardigrades into unprotected low Earth orbit. On return to Earth and rehydration, a number of individuals revived and resumed normal life, including egg laying. Source, Jonsson et al, Current Biology 2008.",
+        "source": "Jonsson et al, Current Biology"
+      },
+      {
+        "no": "CF-003",
+        "tag": "Art",
+        "q": "Which panel of Jan van Eyck's Ghent Altarpiece was stolen in 1934 from Saint Bavo's Cathedral and has never been recovered?",
+        "options": [
+          "Adam and Eve",
+          "The Just Judges",
+          "The Lamb of God",
+          "Singing Angels"
+        ],
+        "correct": 1,
+        "revealTitle": "Case notes",
+        "revealText": "The Just Judges panel was pried off and taken in a theft believed tied to a man named Arsene Goedertier, who hinted at a confession on his deathbed but died before revealing the location. A painted copy stands in its place today while the original remains missing. Source, Saint Bavo's Cathedral conservation records.",
+        "source": "Saint Bavo's Cathedral, Ghent, conservation records"
+      },
+      {
+        "no": "CF-004",
+        "tag": "History",
+        "q": "New York Judge Joseph Crater vanished in August 1930 after stepping into a taxi outside a Manhattan restaurant. What slang phrase did his disappearance give rise to?",
+        "options": [
+          "To do a Crater, meaning to lie under oath",
+          "To pull a Crater, meaning to vanish without a trace",
+          "To go judge, meaning to retire suddenly",
+          "To crater out, meaning to fake one's own death"
+        ],
+        "correct": 1,
+        "revealTitle": "Case notes",
+        "revealText": "Crater was never found, no body and no reliable witness ever turned up, and the NYPD kept the case technically open for nearly fifty years before closing it unsolved in 1979. His name became mid century American slang for disappearing clean, as in pulling a Crater. Source, New York City Police Department historical case files.",
+        "source": "New York City Police Department case files"
+      }
+    ],
+    "bytes": 4434590
   }
 ]
