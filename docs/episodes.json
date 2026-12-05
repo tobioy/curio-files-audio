@@ -2588,5 +2588,79 @@
       }
     ],
     "bytes": 4434590
+  },
+  {
+    "date": "2026-12-05",
+    "label": "Saturday, December 5",
+    "facts_used": [
+      "strasbourg_dancing_plague_1518",
+      "mantis_shrimp_cavitation_punch",
+      "dali_melting_clocks_camembert",
+      "phantom_of_heilbronn_dna_contamination"
+    ],
+    "script": "Picture Strasbourg in July of 1518. A woman named Frau Troffea walks into the street and starts dancing. She does not stop. Not for dinner, not for sleep, not when her feet start bleeding through her shoes. Within a month thirty more people join her, then hundreds, all twitching and spinning in the summer heat with no music and no explanation. The city's own physicians looked at this and decided the cure for too much dancing was, obviously, more dancing. They hired musicians. They built a wooden stage. People kept dropping from exhaustion and heart attacks while the band played on. Nobody agreed on why it happened then and nobody fully agrees now, though modern guesses range from ergot poisoning in the rye bread to a kind of collective stress breakdown nobody had a name for yet.\n\nSpeed up a few centuries and shrink everything down to the size of a fist, and you get the peacock mantis shrimp, an animal that solves its problems the way Strasbourg didn't, with violence too fast for the eye. Its claw snaps shut so quickly it boils a tiny pocket of water around it, and when that bubble collapses it lets out a flash of light and a burst of heat that briefly touches the temperature of the sun's surface. Researchers like Sheila Patek had to film it with cameras shooting thousands of frames a second just to see what was happening, because to the naked eye the shrimp just looks like it twitched. It's strong enough to crack aquarium glass. It did not evolve to impress anyone. It evolved to open snails.\n\nNow go to a cluttered table somewhere in Spain where Salvador Dali is sitting after dinner, staring at a wheel of camembert cheese that's been out too long and has started to sag and ooze across the plate. According to his own telling, that soft drooping cheese was the spark for The Persistence of Memory, the painting with the clocks melting over tree branches and the edge of a cliff. People have spent decades reading Einstein and the fourth dimension into those clocks. Dali's own version of the story is dumber and better, he looked at runny cheese and thought, that, but time.\n\nThen there's the Phantom of Heilbronn, a criminal nobody ever caught because she never existed. For sixteen years her DNA kept turning up at crime scenes across Germany, Austria and France, more than forty of them, including a murdered police officer. Investigators built an entire profile of a highly mobile, highly dangerous woman. Then in 2009 someone finally asked the boring question, where did all these swabs come from. Turned out every single kit had been packed at the same factory, and the cotton swabs themselves were contaminated with the DNA of a female factory worker before they ever touched a crime scene. No phantom, no criminal, just bad quality control turned into a continent wide manhunt.\n\nWhat ties a dancing plague, a shrimp's claw, a cheese plate and a cotton swab together is how much effort people will put into explaining something strange before anyone checks the simple stuff first. Strasbourg hired a band before it asked about the bread. Police built a criminal profile before they asked about the packaging. Sometimes the mystery really is as wild as it looks, and sometimes it is just melting cheese and a man with a paintbrush nearby.\n\nNew file Monday, Wednesday, Saturday.",
+    "cases": [
+      {
+        "no": "CF-001",
+        "tag": "History",
+        "q": "In July 1518, a woman named Frau Troffea started an outbreak in Strasbourg that spread to hundreds of people. What was it?",
+        "options": [
+          "An uncontrollable dancing frenzy that lasted for days",
+          "A citywide laughing fit blamed on bad bread",
+          "A mass sleepwalking epidemic",
+          "A singing contest that turned into a riot"
+        ],
+        "correct": 0,
+        "revealTitle": "Case notes",
+        "revealText": "City physicians prescribed more dancing as the cure and hired musicians and built a stage for it. Dozens reportedly died of exhaustion, heart attacks and stroke before it finally stopped. The cause is still debated, with ergot poisoning and mass psychogenic illness as leading theories.",
+        "source": "John Waller, A Time to Dance, A Time to Die"
+      },
+      {
+        "no": "CF-002",
+        "tag": "Science",
+        "q": "The peacock mantis shrimp's claw punch moves so fast it creates what effect in the surrounding water?",
+        "options": [
+          "Cavitation bubbles that collapse with flashes of light and heat near the temperature of the sun's surface",
+          "A sonic boom that deafens nearby fish",
+          "A whirlpool strong enough to flip small boats",
+          "A static charge that stuns prey on contact"
+        ],
+        "correct": 0,
+        "revealTitle": "Case notes",
+        "revealText": "The claw strikes at roughly 50 miles an hour, fast enough to boil a tiny pocket of water into a collapsing bubble. The collapse releases a burst of light called sonoluminescence and heat briefly rivaling the sun's surface, and the force is strong enough to crack aquarium glass.",
+        "source": "Sheila Patek, published research, Duke University / Science journal"
+      },
+      {
+        "no": "CF-003",
+        "tag": "Art",
+        "q": "What did Salvador Dali later say inspired the melting clocks in The Persistence of Memory?",
+        "options": [
+          "A wheel of camembert cheese left out too long after dinner",
+          "A dream about Einstein's theory of relativity",
+          "Watching candle wax drip at a funeral",
+          "A broken pocket watch his father once owned"
+        ],
+        "correct": 0,
+        "revealTitle": "Case notes",
+        "revealText": "By Dali's own account he was staring at runny, overripe camembert after a meal when the image struck him, and he finished the painting in a matter of hours. The clocks have since been over-analyzed as physics commentary, but the artist's own origin story is simply cheese.",
+        "source": "Salvador Dali, The Secret Life of Salvador Dali, 1942"
+      },
+      {
+        "no": "CF-004",
+        "tag": "Science and History",
+        "q": "For sixteen years European police hunted a mysterious female criminal linked by DNA to over 40 crime scenes across Germany, France and Austria. What was she really?",
+        "options": [
+          "A contamination error from cotton swabs made at the same factory",
+          "An elaborate hoax staged by a rogue detective",
+          "A pair of identical twin sisters working as a team",
+          "A single lab technician's DNA mixed in by accident at one crime lab"
+        ],
+        "correct": 0,
+        "revealTitle": "Case notes",
+        "revealText": "Dubbed the Phantom of Heilbronn, she was linked to crimes including a police officer's murder before the case collapsed in 2009. Investigators traced every contaminated swab back to one factory where cotton kits were packed near a female worker, and no such criminal ever existed.",
+        "source": "Der Spiegel and The Guardian, 2009 reporting; German Federal Criminal Police Office statement"
+      }
+    ],
+    "bytes": 3869927
   }
 ]
