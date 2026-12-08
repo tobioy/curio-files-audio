@@ -2662,5 +2662,79 @@
       }
     ],
     "bytes": 3869927
+  },
+  {
+    "date": "2026-12-08",
+    "label": "Tuesday, December 8",
+    "facts_used": [
+      "battle_of_karansebes_1788",
+      "bombardier_beetle_chemical_defense",
+      "van_gogh_ear_gabrielle_1888",
+      "phineas_gage_tamping_iron_1848"
+    ],
+    "script": "There is a particular kind of catastrophe that nobody plans, the kind where a body, an army, or a beetle simply overreacts to its own fear and the damage writes itself into history. Start in the dark fields near Karansebes in 1788, where the Austrian army was camped out waiting to fight the Ottomans. Some cavalry scouts crossed a river first, found a group of Roma traders selling schnapps, and bought up the whole stock. More soldiers arrived, wanted schnapps too, found none left, and a shoving match broke out. Someone yelled a word that sounded like the enemy was attacking. In pitch darkness, with half the army drunk, nobody checked. Muskets went off. Cavalry bolted through the camp screaming. Infantry regiments, hearing hoofbeats and gunfire and assuming the worst, opened fire on the shapes running toward them, which were their own men. By morning the army had fled in two directions, left behind a wrecked camp, and reportedly thousands of their own casualties, before the actual Ottoman force had even shown up. They arrived two days later to a battlefield already littered with bodies that weren't theirs to make.\n\nIf you want to see a creature handle an actual threat with more composure, look at the bombardier beetle, which also solves a problem with a sudden violent release, except this one is on purpose and works. Inside its abdomen it keeps two chemicals in separate chambers, hydroquinones in one, hydrogen peroxide in the other, kept apart so neither reacts. The moment a predator grabs it, muscles squeeze both chemicals into a reaction chamber lined with enzymes, and the mixture detonates, not metaphorically, actually boils, reaching roughly the temperature of boiling water, and fires out the rear end in rapid pulsed bursts aimed by a rotating nozzle the beetle can swivel like a tiny gun turret. Cornell researchers caught this on high speed film decades ago and confirmed it is a genuine internal explosion, controlled completely, nothing like the chaos at Karansebes, a weapon built from panic that never actually panics.\n\nHuman panic, when it turns inward, looks different again. In December 1888, in Arles, Vincent van Gogh had been living and painting alongside Paul Gauguin in a small yellow house, and the arrangement had curdled into arguments, jealousy, and exhaustion. One night it broke. Van Gogh took a razor to his own ear, wrapped the severed piece in newspaper, and walked it through the streets to a brothel, where he handed it to a woman named Gabrielle and asked her to keep it carefully, as though it were something worth saving rather than something he'd just torn from himself. For over a century the story was treated as half legend, but historian Bernadette Murphy tracked down parish records and local accounts and confirmed Gabrielle existed, confirmed the gift, confirmed the strange tenderness buried inside the violence.\n\nAnd then there is Phineas Gage, a railroad foreman in Vermont in 1848, tamping explosive powder into rock when a spark ignited it early and sent his iron rod, over a meter of metal, straight through his cheek, behind his eye, and out the top of his skull. By every expectation he should have died on the spot. Instead he was talking within minutes, sat upright in an oxcart, and was examined later that day by Dr. John Martyn Harlow, who documented a man very much alive, missing a chunk of frontal lobe, who would survive another twelve years, though the people who knew him swore his whole temperament had changed.\n\nFour explosions, by accident, by design, by grief, by miscalculation, and in every case the aftermath mattered more than the blast. New file Monday, Wednesday, Saturday.",
+    "cases": [
+      {
+        "no": "CF-001",
+        "tag": "History",
+        "q": "In 1788, the Austrian army suffered thousands of casualties at the Battle of Karansebes before the enemy even arrived. Who did they actually fight?",
+        "options": [
+          "Ottoman spies disguised as merchants",
+          "Themselves, in a chaotic drunken friendly fire panic",
+          "A stampeding herd of oxen",
+          "French mercenaries hired by mistake"
+        ],
+        "correct": 1,
+        "revealTitle": "Case notes",
+        "revealText": "Soldiers bought up a local schnapps supply, a scuffle broke out, and a shouted misunderstanding in the dark convinced units the enemy had arrived. Cavalry stampeded, infantry opened fire on their own fleeing comrades, and the army scattered with heavy self-inflicted losses. The actual Ottoman force showed up two days later to an abandoned, wrecked camp.",
+        "source": "Gunther Rothenberg, Napoleon's Great Adversaries"
+      },
+      {
+        "no": "CF-002",
+        "tag": "Science",
+        "q": "The bombardier beetle defends itself by mixing chemicals inside its body to fire a boiling spray at predators. How hot does that spray actually get?",
+        "options": [
+          "About 100C, the boiling point of water",
+          "About 45C, just above body heat",
+          "It's actually ice cold",
+          "About 200C"
+        ],
+        "correct": 0,
+        "revealTitle": "Case notes",
+        "revealText": "Cornell researchers Thomas Eisner and Daniel Aneshansley filmed the beetle mixing hydroquinones and hydrogen peroxide in an internal chamber, triggering a reaction that heats the mixture to boiling. It then fires in rapid pulses, aimed by a swiveling nozzle, hundreds of times a second.",
+        "source": "Eisner and Aneshansley, Cornell University research, published in PNAS"
+      },
+      {
+        "no": "CF-003",
+        "tag": "Art",
+        "q": "In December 1888, Vincent van Gogh cut off part of his own ear after a falling out with Paul Gauguin. What did he reportedly do with it?",
+        "options": [
+          "Mailed it to his brother Theo",
+          "Wrapped it and gave it to a woman at a brothel",
+          "Buried it in the garden at Arles",
+          "Sent it to Gauguin as an apology"
+        ],
+        "correct": 1,
+        "revealTitle": "Case notes",
+        "revealText": "Van Gogh wrapped the severed piece in newspaper and brought it to a woman named Gabrielle at a local brothel, asking her to keep it carefully. Historian Bernadette Murphy's research confirmed Gabrielle's identity, turning a long dismissed rumor into documented fact.",
+        "source": "Bernadette Murphy, Van Gogh's Ear: The True Story"
+      },
+      {
+        "no": "CF-004",
+        "tag": "Science and History",
+        "q": "In 1848, railroad foreman Phineas Gage survived an iron rod blasting through his skull and frontal lobe. What happened immediately afterward?",
+        "options": [
+          "He died within minutes",
+          "He was talking and sitting upright within minutes and lived 12 more years",
+          "He fell into a decade long coma",
+          "He instantly lost all memory of his life"
+        ],
+        "correct": 1,
+        "revealTitle": "Case notes",
+        "revealText": "An accidental explosion drove a tamping iron through Gage's cheek and out the top of his skull, yet he remained conscious and alert almost immediately. Dr. John Martyn Harlow documented his recovery and survival for another twelve years, though witnesses described lasting personality changes, making Gage a founding case in the study of the brain.",
+        "source": "John Martyn Harlow, Publications of the Massachusetts Medical Society"
+      }
+    ],
+    "bytes": 4455487
   }
 ]
