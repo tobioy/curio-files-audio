@@ -2736,5 +2736,79 @@
       }
     ],
     "bytes": 4455487
+  },
+  {
+    "date": "2026-12-10",
+    "label": "Thursday, December 10",
+    "facts_used": [
+      "cadaver_synod_pope_formosus_897",
+      "immortal_jellyfish_turritopsis_dohrnii",
+      "dali_doodle_check_restaurant_payment",
+      "great_stink_london_1858_sewers"
+    ],
+    "script": "Rome, January 897. A corpse is hauled out of its tomb, dressed in papal robes, and propped up on a throne in front of a packed church. This is Pope Formosus, dead nine months, and he is on trial. The new pope, Stephen VI, stands over the rotting body screaming accusations while a terrified young deacon crouches behind the throne, answering the charges on the corpse's behalf, because somebody has to speak for a man with no lungs left. The verdict is guilty. The dead pope's fingers, the ones used for blessings, are hacked off, his robes stripped, and his body pitched into the Tiber. People called it the Cadaver Synod, and it remains one of the strangest things the Catholic Church has ever done to one of its own, proof that even six feet of dirt cannot always keep an argument buried.\n\nNow drift from the Tiber to warmer water, somewhere in the Mediterranean, where a jellyfish the size of a fingernail is doing something no court could ever undo. Turritopsis dohrnii, when it gets old, injured, or simply stressed out by the business of being alive, does not die on schedule. Its specialized cells start reversing, sliding backward through their own development, turning mature tissue back into the raw material of a baby polyp. The jellyfish essentially uncooks itself and starts over. Scientists who first documented this in the 1990s called it transdifferentiation, and divers nicknamed the creature the immortal jellyfish, not because it cannot be killed, a hungry fish will still eat it just fine, but because old age, on its own, never gets the final word.\n\nSalvador Dali understood something about getting the final word too, just with restaurant bills instead of biology. After a long dinner, he would pull out his checkbook, scribble some surreal little doodle across the check, sign it with a flourish, and hand it over looking terribly pleased with himself. He was gambling, correctly, that the owner would frame the thing on the wall as a genuine Dali rather than march it down to a bank teller. A sketch worth more uncashed than cashed. Free dinners for life, funded entirely by other people's good taste. It is one of the great quiet cons in art history, a man turning his own signature into a currency nobody could bear to spend.\n\nMeanwhile, back in London, something else was refusing to be discarded quietly. By the summer of 1858, the River Thames had become an open sewer for a city of over two million people, and a brutal heatwave cooked the whole mess into a stench so overwhelming that Parliament, sitting right on its banks, had to drape chloride of lime soaked curtains over the windows just to keep working. Newspapers called it the Great Stink. Lawmakers who had spent years dodging the expense of a proper sewer system suddenly discovered enormous motivation once the smell reached their own chamber. Engineer Joseph Bazalgette got his funding within weeks, and the sewer network he built underneath London still does the job today.\n\nA rotting pope hauled back into the light, a jellyfish that refuses to age out, a painter who made his own trash sacred, a city forced to deal with what it tried to flush away. Different centuries, different substances entirely, but the same stubborn lesson keeps surfacing. Whatever you bury, whatever you think is finished, whatever you try to quietly get rid of, has a funny habit of coming back and demanding your full attention. New file Monday, Wednesday, Saturday.",
+    "cases": [
+      {
+        "no": "CF-001",
+        "tag": "History",
+        "q": "In 897 AD, which dead pope was dug up, dressed in robes, and put on trial by his successor Pope Stephen VI?",
+        "options": [
+          "Pope Formosus",
+          "Pope Leo III",
+          "Pope Gregory VII",
+          "Pope Urban II"
+        ],
+        "correct": 0,
+        "revealTitle": "Case notes",
+        "revealText": "Stephen VI had Formosus exhumed nine months after burial, propped him on a throne, and tried him for alleged crimes while a deacon answered on his behalf. The corpse was found guilty, mutilated, and dumped in the Tiber, a scandal later known as the Cadaver Synod.",
+        "source": "Liutprand of Cremona, Antapodosis"
+      },
+      {
+        "no": "CF-002",
+        "tag": "Science",
+        "q": "Which jellyfish species can revert its own adult cells back to an earlier polyp stage, essentially restarting its life cycle?",
+        "options": [
+          "Turritopsis dohrnii",
+          "Aurelia aurita",
+          "Cassiopea xamachana",
+          "Chrysaora fuscescens"
+        ],
+        "correct": 0,
+        "revealTitle": "Case notes",
+        "revealText": "When stressed, injured, or starving, Turritopsis dohrnii undergoes transdifferentiation, converting mature cells back into juvenile polyp form rather than dying of old age. It is still eaten by predators and can die, but age alone does not finish it.",
+        "source": "Bavestrello et al, Biological Bulletin, 1996"
+      },
+      {
+        "no": "CF-003",
+        "tag": "Art",
+        "q": "Salvador Dali reportedly paid restaurant bills with checks he doodled on, counting on what to avoid actually paying?",
+        "options": [
+          "That the owner would keep it as art instead of cashing it",
+          "That his bank account was overdrawn",
+          "That Spanish checks took months to clear",
+          "That the currency had changed"
+        ],
+        "correct": 0,
+        "revealTitle": "Case notes",
+        "revealText": "Dali would sketch a quick surreal doodle onto a signed check, betting that the recipient would frame the autographed artwork rather than deposit it at the bank. The trick reportedly covered years of free meals.",
+        "source": "Ian Gibson, The Shameful Life of Salvador Dali"
+      },
+      {
+        "no": "CF-004",
+        "tag": "History",
+        "q": "What 1858 environmental crisis finally forced Parliament to fund a modern sewer system for London?",
+        "options": [
+          "The Great Stink",
+          "The Great Fog",
+          "The Great Frost",
+          "The Great Thaw"
+        ],
+        "correct": 0,
+        "revealTitle": "Case notes",
+        "revealText": "A summer heatwave baked raw sewage in the Thames until the smell reached Parliament itself, driving lawmakers to drape chloride of lime curtains over the windows and finally approve funding. Engineer Joseph Bazalgette built the resulting sewer network within weeks of approval.",
+        "source": "Museum of London, The Great Stink of 1858"
+      }
+    ],
+    "bytes": 4139092
   }
 ]
