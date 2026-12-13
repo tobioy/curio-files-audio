@@ -2810,5 +2810,79 @@
       }
     ],
     "bytes": 4139092
+  },
+  {
+    "date": "2026-12-13",
+    "label": "Sunday, December 13",
+    "facts_used": [
+      "siege_of_paris_1870_zoo_animals_eaten",
+      "titan_arum_corpse_flower_thermogenesis",
+      "mona_lisa_theft_1911_peruggia",
+      "planarian_flatworm_regeneration"
+    ],
+    "script": "Paris, Christmas Day, 1870. The Prussian army has the city locked in a chokehold, no bread, no coal, no mercy, and the fanciest restaurant in town decides this is the perfect night to get creative. Voisin prints up a menu like nothing the culinary world has seen before, consommé of elephant, roasted camel, antelope terrine, kangaroo stew, a side of stuffed donkey's head for good measure. The elephants, Castor and Pollux, famous residents of the Jardin des Plantes, go first, dispatched by the zoo's own veterinarian because frankly there's nothing left in the pantry. Parisians eat like royalty while shells fall outside, because starvation makes a surprisingly good sommelier.\n\nHunger, it turns out, makes a plant creative too, just in the opposite direction. The titan arum, better known as the corpse flower, doesn't wait for anyone to be hungry, it just smells like something already died. Right before it blooms, usually once every several years, it cranks up its own internal temperature through a trick called thermogenesis, warming its core close to human body heat so its stink of rotting meat carries further on the night air. Carrion beetles and flesh flies come rushing in expecting a corpse buffet and instead get tricked into pollinating a flower that only stays open for a day or two before collapsing back into looking perfectly innocent. Nature figured out false advertising long before restaurants did.\n\nSpeaking of things people desperately want that aren't what they seem, in August 1911 a Louvre handyman named Vincenzo Peruggia walked up to the Mona Lisa, lifted her straight off the wall, tucked her under his work smock, and strolled out a side door on a day the museum happened to be closed for photography. Nobody noticed she was gone for over twenty four hours. Peruggia wasn't some criminal mastermind, he genuinely believed Leonardo's masterpiece belonged back in Italy, so he kept her hidden in a trunk in his Paris apartment for two years, sleeping a few feet from the most wanted painting on earth, before he finally tried to sell her to a dealer in Florence and got nabbed. Funny enough, the theft is half the reason the painting became the global icon it is today, nothing like a good disappearance to build a legend.\n\nAnd if you want to see something actually come back from nothing, forget legends, go find a planarian flatworm and a pair of scissors. Slice one into a dozen pieces and you're not committing a dozen murders, you're starting a dozen worms. Each fragment regrows whatever it lost, muscles, gut, skin, and yes, even a brand new brain built from scratch, stem cells reorganizing themselves into a working nervous system like nothing happened. Thomas Hunt Morgan was slicing these things up in labs over a century ago trying to figure out the trick, and biologists are still at it, because a creature that treats decapitation as a minor inconvenience has a lot to teach us about rebuilding.\n\nStarving Parisians improvising a menu out of zoo animals, a flower faking death to get what it needs, a homesick handyman who thought he could just walk out with the Mona Lisa, a worm that turns getting chopped into a reproduction strategy, none of it is polite, none of it is what you'd expect, and all of it actually happened. Desperation and desire make everybody, human, plant, or worm, a little bit of a genius.\n\nNew file Monday, Wednesday, Saturday.",
+    "cases": [
+      {
+        "no": "CF-001",
+        "tag": "History",
+        "q": "During the Prussian siege of Paris in 1870, starving Parisians famously dined on residents of which local institution for a lavish Christmas menu?",
+        "options": [
+          "Jardin des Plantes zoo",
+          "Notre Dame bell tower pigeons",
+          "Palace of Versailles stables",
+          "Louvre basement rats"
+        ],
+        "correct": 0,
+        "revealTitle": "Case notes",
+        "revealText": "On Christmas Day 1870, the restaurant Voisin served consomme of elephant, roasted camel, kangaroo stew and stuffed donkey's head, all sourced from the besieged Jardin des Plantes zoo. The elephants, Castor and Pollux, were shot by the zoo's own vet once the pantry ran dry. Fine dining under artillery fire, because starvation does not negotiate.",
+        "source": "Smithsonian Magazine, accounts of the Siege of Paris 1870-71"
+      },
+      {
+        "no": "CF-002",
+        "tag": "Science",
+        "q": "The corpse flower, titan arum, lures pollinating insects by doing what right before it blooms?",
+        "options": [
+          "Heating its own core to near human body temperature",
+          "Freezing itself to attract polar insects",
+          "Glowing blue to attract bats",
+          "Changing color to mimic rotten fruit"
+        ],
+        "correct": 0,
+        "revealTitle": "Case notes",
+        "revealText": "Titan arum raises its internal temperature through thermogenesis, pushing its stench of rotting flesh further into the night air. Carrion beetles and flesh flies swarm in expecting a corpse and end up pollinating a flower that blooms for barely a day or two every few years.",
+        "source": "Chicago Botanic Garden, titan arum research notes"
+      },
+      {
+        "no": "CF-003",
+        "tag": "Art and History",
+        "q": "How did a Louvre employee steal the Mona Lisa in 1911?",
+        "options": [
+          "He hid it under his coat and walked out the front door",
+          "He lowered it out a window on ropes",
+          "He swapped it for a forgery during restoration",
+          "He smuggled it inside a delivery cart of paintings"
+        ],
+        "correct": 0,
+        "revealTitle": "Case notes",
+        "revealText": "Vincenzo Peruggia lifted the painting off the wall, tucked it under his work smock, and left during a day the museum was closed for photography, unnoticed for over a day. He kept it in a trunk in his apartment for two years, convinced it belonged in Italy, until he tried selling it to a Florence dealer.",
+        "source": "Smithsonian Magazine, The Theft That Made the Mona Lisa a Masterpiece"
+      },
+      {
+        "no": "CF-004",
+        "tag": "Science",
+        "q": "Cut a planarian flatworm into several pieces and what happens?",
+        "options": [
+          "Each piece regrows into a complete new worm, brain included",
+          "Only the head piece survives",
+          "All the pieces die within hours",
+          "The pieces fuse back into one worm"
+        ],
+        "correct": 0,
+        "revealTitle": "Case notes",
+        "revealText": "Slice a planarian into a dozen pieces and each fragment regenerates into a fully functioning worm, regrowing a brand new brain from stem cells. Thomas Hunt Morgan documented this over a century ago, and researchers still use planaria to study how nervous systems rebuild themselves from scratch.",
+        "source": "Thomas Hunt Morgan, Regeneration, 1901"
+      }
+    ],
+    "bytes": 4188830
   }
 ]
