@@ -2884,5 +2884,79 @@
       }
     ],
     "bytes": 4188830
+  },
+  {
+    "date": "2026-12-15",
+    "label": "Tuesday, December 15",
+    "facts_used": [
+      "emperor_norton_san_francisco_1859",
+      "honey_never_spoils_ancient_egypt",
+      "leonardo_da_vinci_mirror_writing",
+      "project_pigeon_bf_skinner_missile"
+    ],
+    "script": "San Francisco, 1859. A failed rice speculator named Joshua Norton walks into the offices of the Daily Evening Bulletin and hands over a letter. In it, he declares himself Emperor of the United States. No election. No coup. Just a man, some stationery, and absolute confidence. The newspaper prints it as a joke. The city, somehow, does not take the joke and move on. Instead merchants start accepting his hand drawn currency. Restaurants seat him for free. Streetcar conductors tip their hats. For twenty one years Emperor Norton I issues decrees, bans the word Frisco, and strolls around in a feathered hat while an entire city quietly agrees to participate in his delusion, because honestly it is more fun than not. Commitment, it turns out, is contagious.\n\nThousands of years earlier and several thousand miles east, something even stranger is holding its shape without anyone believing in it at all. Seal up a jar of honey in a dark tomb, forget about it for three millennia, and when archaeologists finally crack it open, it is still soft, still sweet, still entirely edible. No magic spell required. Bees pack honey with so little water and so much acidity, laced with a dab of hydrogen peroxide from their own stomach enzymes, that bacteria simply cannot get a foothold. Pots recovered near Tutankhamun's tomb proved the point. While pharaohs crumbled to dust, their snack drawer did not. Some things do not need belief to persist. They just need chemistry and a good lid.\n\nMeanwhile, a few centuries before any of that honey was dug up, in a candlelit workshop in Florence or Milan, Leonardo da Vinci is hunched over a notebook, scribbling anatomy diagrams and flying machine sketches in handwriting that runs backward across the page. Left handed and apparently unbothered by convention, he wrote right to left for most of his life, producing thousands of pages that only resolve into normal Italian when held up to a mirror. Was it to stop prying eyes from stealing his ideas. Was it simply more comfortable for a left hander dragging a quill across paper without smearing the ink. Nobody alive can ask him, so historians argue about it over coffee while the notebooks sit in glass cases, quietly keeping their secrets the exact same way they always have, sideways and unapologetic.\n\nNow fast forward to the 1940s, where another kind of confidence takes flight, literally. Psychologist B.F. Skinner, famous for training pigeons to peck at things for rewards, pitches the military on an idea nobody requested. Strap a pigeon into the nose cone of a missile. Project the target onto a screen in front of it. The pigeon, trained to peck at the image, steers the weapon by nudging its beak left or right as the picture drifts. Three pigeons per missile for redundancy, because democracy apparently extends to guided bombs. The Pentagon watched it work, admitted it worked, and then canceled the whole program anyway, less because the birds failed and more because the idea of trusting national defense to pigeons made everyone deeply uncomfortable. Skinner was unbothered. He wrote about his feathered recruits for years afterward with what can only be described as professional pride.\n\nFour very different commitments to a strange bit, a man in a cape, a jar in the dark, a quill moving the wrong direction, and a bird trusting a screen. None of them asked permission to be ridiculous. All of them held up anyway. New file Monday, Wednesday, Saturday.",
+    "cases": [
+      {
+        "no": "CF-001",
+        "tag": "History",
+        "q": "In 1859, who declared himself Emperor of the United States in a letter to San Francisco newspapers, prompting the city to accept his own currency for two decades?",
+        "options": [
+          "Joshua Norton",
+          "Mark Twain",
+          "Leland Stanford",
+          "William Sharon"
+        ],
+        "correct": 0,
+        "revealTitle": "Case notes",
+        "revealText": "Joshua Abraham Norton, a ruined businessman, declared himself Emperor Norton I in 1859. San Francisco merchants accepted his handwritten scrip and newspapers printed his decrees for over twenty years until his death in 1880.",
+        "source": "William Drury, Emperor Norton, Mad Monarch of America"
+      },
+      {
+        "no": "CF-002",
+        "tag": "Science",
+        "q": "Archaeologists found jars of honey in ancient Egyptian tombs thousands of years old that were still what?",
+        "options": [
+          "Edible",
+          "Fermented into wine",
+          "Turned to stone",
+          "Glowing"
+        ],
+        "correct": 0,
+        "revealTitle": "Case notes",
+        "revealText": "Honey's low moisture, high acidity, and trace hydrogen peroxide from bee enzymes make it nearly bacteria proof. Pots found near Tutankhamun's tomb remained edible after roughly three thousand years underground.",
+        "source": "Smithsonian Magazine, The Science Behind Honey's Eternal Shelf Life"
+      },
+      {
+        "no": "CF-003",
+        "tag": "Art",
+        "q": "Leonardo da Vinci filled his notebooks with thousands of pages written in what style, readable only with a mirror?",
+        "options": [
+          "Mirror writing, right to left",
+          "Invisible ink",
+          "Coded numerals",
+          "Latin shorthand"
+        ],
+        "correct": 0,
+        "revealTitle": "Case notes",
+        "revealText": "Leonardo, who was left handed, wrote most of his notebooks backward, right to left, so the text only reads correctly when held up to a mirror. Historians still debate whether it was secrecy or simple comfort for his hand.",
+        "source": "British Library, Leonardo da Vinci manuscripts collection"
+      },
+      {
+        "no": "CF-004",
+        "tag": "Science combined with History",
+        "q": "During World War II, psychologist B.F. Skinner tried to guide missiles using what unlikely crew member riding in the nose cone and pecking at a screen?",
+        "options": [
+          "Pigeons",
+          "Rats",
+          "Cats",
+          "Bees"
+        ],
+        "correct": 0,
+        "revealTitle": "Case notes",
+        "revealText": "Skinner's Project Pigeon trained birds to peck at a projected target, their pecks steering the missile's control fins, and tests showed it actually worked. The military shelved it anyway, and Skinner later wrote fondly about his feathered pilots.",
+        "source": "B.F. Skinner, Pigeons in a Pelican, American Psychologist, 1960"
+      }
+    ],
+    "bytes": 4465101
   }
 ]
