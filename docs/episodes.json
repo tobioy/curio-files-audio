@@ -2958,5 +2958,79 @@
       }
     ],
     "bytes": 4465101
+  },
+  {
+    "date": "2026-12-16",
+    "label": "Wednesday, December 16",
+    "facts_used": [
+      "boston_molasses_flood_1919",
+      "narwhal_tusk_nerve_sensor",
+      "scream_munch_theft_1994",
+      "tunguska_event_1908"
+    ],
+    "script": "Pressure builds quietly, right up until it does not. That is the thread running through four completely unrelated disasters that all share one habit, something holds steady for a long time and then everything changes in about ninety seconds. Start in Boston, January 1919, where a cooperage company had been storing molasses in a steel tank five stories tall, poorly riveted and probably never tested properly. On a warmish afternoon the tank groaned, then split open, and a wave of syrup twenty five feet high rolled down Commercial Street at something like thirty five miles an hour, which sounds slow until you realize molasses does not stop, it just keeps coming, swallowing horses, buildings, and twenty one people who had no chance of outrunning dessert. Survivors said Boston smelled like caramel for decades after, every hot summer day bringing the ghost of the flood back up through the pavement. Stephen Puleo wrote the definitive account in his book Dark Tide, and engineers still use the disaster as a case study in what happens when nobody checks the rivets.\n\nNow go cold, and north, to a narwhal gliding under Arctic ice with what looks like a unicorn horn jutting from its face. That tusk is actually a tooth, spiraled and overgrown, and for centuries nobody could explain why an animal would need an eight foot incisor sticking out of its skull. Then researchers at Harvard and the National Institute of Standards and Technology cut one open and found it riddled with microscopic tubules connecting to as many as ten million nerve endings. The tusk is not a weapon so much as a sensor, reading salinity, temperature, and pressure in the water around it, the narwhal equivalent of sticking a very long, very sensitive finger out the window to check the weather. Pressure again, this time read instead of released.\n\nPressure of a different kind hit Edvard Munch's The Scream in February 1994, the same month Norway was hosting the Winter Olympics in Lillehammer and every police officer in the country was busy with security for the opening ceremony. Thieves used that exact distraction, climbed a ladder to a window at the National Gallery in Oslo, and had the painting off the wall in under a minute, leaving behind a postcard that read thanks for the poor security. It turned up a few months later in a sting operation, slightly damaged but intact, and a second version of the painting was stolen again in 2004 from a different Oslo museum, because apparently the lesson did not fully take the first time.\n\nAnd then there is the morning of June 30, 1908, over the Stony Tunguska River in Siberia, when the sky itself seemed to burst. Witnesses described a blue fireball brighter than the sun, followed by a shockwave that knocked people off their feet forty miles away and flattened roughly two thousand one hundred fifty square kilometers of forest, trees all pointing outward from a center where, strangely, no crater has ever been found. The leading explanation is an asteroid or comet fragment that exploded in the air before ever touching ground, releasing energy equivalent to hundreds of Hiroshima bombs, but the full physics of it is still argued over by scientists at places like NASA more than a century later.\n\nA tank, a tusk, a painting, a sky. Each one held something back until it absolutely could not anymore, and the world around them simply had to deal with the aftermath. Pressure does not ask permission before it lets go. New file Monday, Wednesday, Saturday.",
+    "cases": [
+      {
+        "no": "CF-001",
+        "tag": "History",
+        "q": "In January 1919, a disaster in Boston's North End killed 21 people when a massive tank burst open, unleashing what?",
+        "options": [
+          "A wave of molasses",
+          "A cloud of chlorine gas",
+          "A flood of beer",
+          "A collapse of ice blocks"
+        ],
+        "correct": 0,
+        "revealTitle": "Case notes",
+        "revealText": "A badly built 2.3 million gallon molasses tank ruptured on Commercial Street, sending a 25 foot wave moving around 35 miles per hour through the neighborhood, killing 21 people and injuring 150. The smell reportedly lingered in Boston on hot days for decades afterward.",
+        "source": "Stephen Puleo, Dark Tide"
+      },
+      {
+        "no": "CF-002",
+        "tag": "Science",
+        "q": "A narwhal's famous tusk is actually an overgrown tooth packed with up to how many nerve endings?",
+        "options": [
+          "Ten million",
+          "One hundred",
+          "Five hundred thousand",
+          "About a dozen"
+        ],
+        "correct": 0,
+        "revealTitle": "Case notes",
+        "revealText": "Researchers cutting into narwhal tusks found them riddled with microscopic tubules linked to roughly ten million nerve endings, turning what looks like a weapon into a sensory organ that reads salinity, temperature, and pressure in seawater.",
+        "source": "Harvard School of Dental Medicine research summary"
+      },
+      {
+        "no": "CF-003",
+        "tag": "Art",
+        "q": "Edvard Munch's painting The Scream was stolen from an Oslo museum in 1994, taking advantage of security distracted by what event?",
+        "options": [
+          "The Winter Olympics in Lillehammer",
+          "A royal wedding",
+          "A nationwide election",
+          "A Eurovision broadcast"
+        ],
+        "correct": 0,
+        "revealTitle": "Case notes",
+        "revealText": "Thieves pulled the painting off the wall of Oslo's National Gallery in under a minute while police attention was fixed on the Lillehammer Winter Olympics opening ceremony, leaving a note thanking the museum for its poor security. It was recovered months later undamaged in a sting operation.",
+        "source": "National Gallery of Norway, official incident history"
+      },
+      {
+        "no": "CF-004",
+        "tag": "History and Science",
+        "q": "In 1908, a mysterious airborne explosion over Siberia flattened roughly how many square kilometers of forest, with no crater ever found?",
+        "options": [
+          "About 2,150 square kilometers",
+          "About 20 square kilometers",
+          "About 200,000 square kilometers",
+          "About 2 square kilometers"
+        ],
+        "correct": 0,
+        "revealTitle": "Case notes",
+        "revealText": "The Tunguska event flattened an estimated 2,150 square kilometers of forest, with trees knocked outward from a central point where no impact crater has ever been located. The leading theory is an asteroid or comet fragment that detonated in the atmosphere before reaching the ground.",
+        "source": "NASA, Near Earth Object Program summary on Tunguska"
+      }
+    ],
+    "bytes": 4459249
   }
 ]
