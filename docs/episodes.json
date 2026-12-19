@@ -3032,5 +3032,79 @@
       }
     ],
     "bytes": 4459249
+  },
+  {
+    "date": "2026-12-19",
+    "label": "Saturday, December 19",
+    "facts_used": [
+      "loch_ness_surgeons_photograph_hoax_1934",
+      "michelangelo_sistine_ceiling_standing_not_lying",
+      "oregon_exploding_whale_1970",
+      "octopus_blue_blood_hemocyanin"
+    ],
+    "script": "Picture Scotland, 1933. A big game hunter named Marmaduke Wetherell gets sent by a newspaper to find the Loch Ness Monster, and he finds something, big three toed footprints along the shore. Experts take one look and burst out laughing, the tracks were made with a dried hippo foot, probably an umbrella stand. Wetherell is humiliated in print, which is a very specific kind of 1930s bad day, and he does what any proud man would do, he builds a fake monster out of a toy submarine and plastic wood, hands a photo of it to a surgeon friend to put his name on for respectability, and lets the world believe in Nessie for sixty years. The man behind the camera confessed on his deathbed decades later, his son even helped build the model as a teenager. Sometimes the monster is just a man who cannot admit he was wrong.\n\nNow slide over to Rome, a few centuries earlier, where another myth needed debunking, this one about the ceiling of the Sistine Chapel. Everyone pictures Michelangelo flat on his back for four years, paint dripping into his eyes, suffering nobly. He was not lying down. He designed a custom scaffold that let him stand and lean backward, head craned up, for hours at a stretch, which if anything sounds worse. We know this because he complained about it himself, in an actual poem, griping that his beard pointed at heaven, his brush dripped a rich pavement on his face, his belly was squashed up under his chin. Even geniuses write bad breakup poetry about their jobs.\n\nSpeaking of bodies in terrible positions, in November 1970 a dead sperm whale washed up on a beach in Florence, Oregon, roughly eight tons of it, ripening fast. Nobody wanted to bury it, nobody wanted to tow it, so the Oregon highway engineer in charge decided the solution was dynamite, half a ton of it, packed against the carcass so the blast would supposedly vaporize the blubber into tiny bits the seagulls could handle. Instead it launched whale chunks the size of car doors hundreds of feet into the air, over spectators, over a parking lot, and directly onto a car, crushing its roof. The man in charge later admitted on camera he might have overestimated the dynamite a little. The seagulls did not touch the leftovers, there was plenty to not touch.\n\nAnd if you want a creature that sounds made up but genuinely is not, try the octopus, which runs on blue blood. Human blood is red because it is built around iron in hemoglobin, but octopus blood uses a copper based protein called hemocyanin instead, which turns a pale blue when it is carrying oxygen through the body. Copper is also a much worse oxygen carrier in cold water, which is part of why octopuses evolved three separate hearts, two to pump blood through the gills and one to push it everywhere else, essentially running a spare generator so the main system does not have to work quite so hard in icy depths.\n\nPut these four side by side and a pattern falls out. A man fakes a monster because the real world embarrassed him. A genius complains about a job that history quietly exaggerated anyway. A government tries to erase a whale and ends up raining it down on a parking lot. And an actual sea creature just casually runs three hearts and blue blood with zero need for anyone to lie about it. The real stuff never needed the hoax, it was strange enough already. New file Monday, Wednesday, Saturday.",
+    "cases": [
+      {
+        "no": "CF-001",
+        "tag": "History",
+        "q": "The famous 1934 Surgeon's Photograph of the Loch Ness Monster was orchestrated by which humiliated big game hunter?",
+        "options": [
+          "Marmaduke Wetherell",
+          "Robert Kenneth Wilson",
+          "Arthur Conan Doyle",
+          "Christian Spurling"
+        ],
+        "correct": 0,
+        "revealTitle": "Case notes",
+        "revealText": "Wetherell had just been publicly mocked for mistaking hippo foot tracks for monster prints, so he built a fake Nessie from a toy submarine and plastic wood out of spite. His son in law confessed to the whole scheme decades later in 1994.",
+        "source": "The Sunday Telegraph, 1994 confession interview"
+      },
+      {
+        "no": "CF-002",
+        "tag": "Art",
+        "q": "Contrary to popular belief, how did Michelangelo actually paint the Sistine Chapel ceiling?",
+        "options": [
+          "Lying flat on his back",
+          "Standing on a scaffold, leaning backward",
+          "On a suspended floating platform",
+          "Kneeling on the altar below"
+        ],
+        "correct": 1,
+        "revealTitle": "Case notes",
+        "revealText": "He designed his own freestanding scaffold that let him stand upright while tilting his head back for hours at a time. He even wrote a poem complaining about paint dripping onto his face and his body contorting into a terrible shape.",
+        "source": "Michelangelo's sonnet to Giovanni da Pistoia, cited by the National Gallery of Art"
+      },
+      {
+        "no": "CF-003",
+        "tag": "Science",
+        "q": "In 1970, Oregon highway officials tried to dispose of a beached whale carcass using what method?",
+        "options": [
+          "Towing it back to sea",
+          "Burning it with gasoline",
+          "Half a ton of dynamite",
+          "Bulldozing it into a pit"
+        ],
+        "correct": 2,
+        "revealTitle": "Case notes",
+        "revealText": "The blast launched massive chunks of blubber hundreds of feet, crushing a car in a parking lot and showering onlookers who had gathered to watch. The engineer in charge later admitted on camera that he had probably used a bit too much dynamite.",
+        "source": "KATU News archival footage, 1970"
+      },
+      {
+        "no": "CF-004",
+        "tag": "Science",
+        "q": "Octopus blood runs blue because it relies on a copper based protein called what, instead of hemoglobin?",
+        "options": [
+          "Chlorophyll",
+          "Myoglobin",
+          "Hemocyanin",
+          "Ferritin"
+        ],
+        "correct": 2,
+        "revealTitle": "Case notes",
+        "revealText": "Hemocyanin carries oxygen using copper instead of iron, turning the blood pale blue when oxygenated. Because copper is a weaker oxygen carrier in cold water, octopuses evolved three hearts to keep circulation running efficiently.",
+        "source": "Smithsonian Ocean, Smithsonian Institution"
+      }
+    ],
+    "bytes": 4170857
   }
 ]
