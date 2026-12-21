@@ -3106,5 +3106,79 @@
       }
     ],
     "bytes": 4170857
+  },
+  {
+    "date": "2026-12-21",
+    "label": "Monday, December 21",
+    "facts_used": [
+      "napoleon_rabbit_hunt_1807",
+      "icefish_clear_blood_channichthyidae",
+      "artemisia_gentileschi_judith_revenge_painting",
+      "blood_falls_antarctica_iron_oxide"
+    ],
+    "script": "Picture a glacier in Antarctica, dribbling something that looks exactly like a crime scene. No body, no weapon, just a five story wall of ice weeping deep red into the snow. People saw it in 1911 and assumed the worst. Turns out it is not blood at all, it is salt water trapped under the glacier for over a million years, so loaded with iron that the second it hits open air it rusts, the way a nail goes orange in the rain, except the nail is an entire frozen lake and the rust is Instagram famous. Scientists like Jill Mikucki have drilled into that hidden lake and found it crawling with microbes that have been sealed off from sunlight since before modern humans existed, quietly surviving in the dark on nothing but rock chemistry. So the scariest looking thing in Antarctica turns out to be geology cosplaying as a murder.\n\nNow flip it around and go to the actual ocean nearby, where the fish have taken the opposite approach. Icefish, officially the family Channichthyidae, are the only vertebrates on Earth known to run on blood with no red in it at all. No hemoglobin, no color, just clear plasma sliding through their gills like they filled up on tap water instead of blood. A Norwegian zoologist named Johan Ruud figured this out in the 1950s and published it in Nature, probably while other scientists accused him of describing a ghost. The trick works because freezing water holds more dissolved oxygen than warm water, so the fish just soak it straight into their plasma and skip the red cells altogether. Blood Falls looks horrifying and is just rust. Icefish look impossible and are just really good at being cold.\n\nHumans, of course, cannot resist dressing up violence as something prettier, and nobody proved that better than Artemisia Gentileschi. In 1612 she testified in a Roman courtroom, under torture devices meant to test if she was lying, that her painting teacher Agostino Tassi had raped her. He was convicted. She was seventeen. Not long after, she picked up a brush and painted Judith Beheading Holofernes, and she did not paint a polite biblical scene, she painted the sawing, the spurting, the actual physical labor of killing a man, with her own face on Judith and her attacker's face on the corpse. Every other painter of the era made beheadings look dainty. Artemisia made it look like work, because for her it clearly was.\n\nAnd then there is Napoleon, who in 1807 wanted a nice relaxing rabbit hunt to celebrate crushing the Russians at Tilsit. His chief of staff rounded up what he thought were wild rabbits, except they were farm raised rabbits who had spent their entire lives associating humans with dinner. The second the cages opened, instead of fleeing into the woods like a hunted animal is supposed to, the rabbits sprinted straight at Napoleon and his officers, swarming the imperial carriage, climbing his coat, treating the conqueror of Europe like a feed bucket. He had to retreat under a wave of fluffy ambush. Baron Thiebault wrote it all down, and historians have been delighted ever since that the man who outmaneuvered entire empires could not outmaneuver bunnies that thought he had snacks.\n\nFour very different scenes, one quiet joke underneath all of them, nothing is ever as dramatic or as gentle as it first appears. The blood is rust, the blood is missing, the massacre is a masterpiece, and the hunt is an ambush running the other way. New file Monday, Wednesday, Saturday.",
+    "cases": [
+      {
+        "no": "CF-001",
+        "tag": "History",
+        "q": "In 1807, Napoleon staged a celebratory hunt that turned into chaos when what animal charged his party instead of fleeing?",
+        "options": [
+          "Wild boars",
+          "Rabbits",
+          "Geese",
+          "Foxes"
+        ],
+        "correct": 1,
+        "revealTitle": "Case notes",
+        "revealText": "Napoleon's staff gathered farm raised rabbits for an easy victory hunt, but the bunnies associated humans with food, not danger, and swarmed his carriage instead of running. He had to retreat under a wave of fur. Documented in Baron Thiebault's memoirs.",
+        "source": "Memoirs of Baron Thiebault"
+      },
+      {
+        "no": "CF-002",
+        "tag": "Science",
+        "q": "What Antarctic fish family lacks hemoglobin entirely, giving it clear, colorless blood?",
+        "options": [
+          "Icefish (Channichthyidae)",
+          "Antarctic cod",
+          "Lanternfish",
+          "Anchovies"
+        ],
+        "correct": 0,
+        "revealTitle": "Case notes",
+        "revealText": "Channichthyidae are the only known vertebrates with no red blood cells, surviving on oxygen dissolved directly in clear plasma. Freezing water holds more oxygen, so they simply do not need hemoglobin to get by. First described by zoologist Johan Ruud.",
+        "source": "Nature, 1954, Johan Ruud"
+      },
+      {
+        "no": "CF-003",
+        "tag": "Art",
+        "q": "After surviving a highly publicized assault trial, Artemisia Gentileschi painted herself into which gory biblical scene?",
+        "options": [
+          "Salome with the head of John",
+          "David and Goliath",
+          "Judith Beheading Holofernes",
+          "Samson and Delilah"
+        ],
+        "correct": 2,
+        "revealTitle": "Case notes",
+        "revealText": "At seventeen, Artemisia testified that her teacher Agostino Tassi had raped her, enduring torture devices to prove she was telling the truth. She then painted Judith with her own face and Holofernes with her attacker's, rendering the beheading with blunt physical force most painters of the era avoided.",
+        "source": "Uffizi Gallery collection records"
+      },
+      {
+        "no": "CF-004",
+        "tag": "Science",
+        "q": "What actually causes Antarctica's Blood Falls to pour crimson liquid from Taylor Glacier?",
+        "options": [
+          "Red algae bloom",
+          "Iron oxide in ancient trapped brine",
+          "Volcanic sediment",
+          "Red lichen growth"
+        ],
+        "correct": 1,
+        "revealTitle": "Case notes",
+        "revealText": "Blood Falls is fed by a hyper salty lake sealed under the glacier for over a million years. The water is loaded with iron, and the moment it hits open air it rusts, turning the ice blood red. Researcher Jill Mikucki has studied the ancient microbes living in that hidden lake.",
+        "source": "Science journal, research by Jill Mikucki"
+      }
+    ],
+    "bytes": 4317979
   }
 ]
