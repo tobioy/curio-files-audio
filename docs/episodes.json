@@ -3180,5 +3180,79 @@
       }
     ],
     "bytes": 4317979
+  },
+  {
+    "date": "2026-12-23",
+    "label": "Wednesday, December 23",
+    "facts_used": [
+      "pig_war_1859_san_juan_islands",
+      "cane_toad_invasion_australia_1935",
+      "bosch_garden_earthly_delights_butt_song",
+      "radium_girls_dial_painters"
+    ],
+    "script": "Every disaster in this episode starts the same way. Somebody looks at a small, dumb problem and says, I've got this. Then everything gets worse, forever.\n\nTake San Juan Island, 1859. An American farmer named Lyman Cutlar has a potato patch. A British-owned pig, free-ranging and extremely food-motivated, keeps eating his potatoes. Cutlar warns the pig's owner. The pig does not care. Cutlar shoots the pig. This is, legally, a disaster, because nobody has actually decided who owns San Juan Island, America or Britain, and suddenly a dead pig is a border incident. British warships show up. American troops dig in. For weeks two empires glare at each other over a potato patch while soldiers build earthworks and somebody probably writes a very stiff letter home. Nobody fires a shot at a person. The only blood spilled belongs to the pig. It takes until 1872, and an actual arbitration by the German Kaiser, to settle who owns the island. The pig does not get a say in any of it, being deceased, and also a pig.\n\nAustralia, 1935, has its own appetite problem, except this time humans are the ones who think they've got this. Cane beetles are wrecking sugarcane crops in Queensland. Someone remembers that cane toads eat beetles in South America, so about a hundred of them get shipped in and released, no quarantine, no trial run, just vibes and optimism. The toads take one look at the situation and decide the cane beetles, which mostly live up on the stalks, are too much effort to reach. Instead the toads eat literally everything else, breed at an unholy rate, and turn out to be poisonous enough to kill any native predator that tries to eat them back. Ninety years later there are hundreds of millions of them hopping across the continent, and the beetles are doing just fine.\n\nMeanwhile, five hundred years earlier and an ocean away, Hieronymus Bosch is quietly setting a trap for the future. In the hell panel of The Garden of Earthly Delights, among the demons and the giant ears and the man being devoured by a bird-headed judge, there's a sinner lying face down with actual musical notation painted across his bare backside. For centuries this is just one more horror in a painting full of horrors. Then in 2014 a music student in Oklahoma named Amelia Hamrick gets curious, zooms in, and transcribes the notes. The internet does the rest. A five hundred year old painting produces a brand new piece of music, properly dubbed online as the five hundred year old butt song from hell, and somewhere Bosch is either delighted or furious, there's no third option.\n\nThen there's the radium girls, which starts as a workplace solution and ends as a workplace horror. In the 1910s and 20s, young women at factories like the US Radium Corporation paint watch dials with radium-laced paint so they glow in the dark, a genuinely cool product. To keep the brush tips fine enough for tiny numbers, supervisors teach the painters to shape the bristles with their lips, over and over, all day, every day. The company insists radium is harmless, even healthy. It is not. Workers start developing crumbling jawbones, tumors, anemia. Women like Grace Fryer fight back in court, and their case becomes one of the first major victories for workplace safety law in America.\n\nA pig, a toad, a painting, a paintbrush. None of them look dangerous going in. All of them prove the same point, that the smallest decisions, made fast and without asking enough questions, are the ones that end up in the history books, the biology textbooks, or the museum catalog, usually with a body count or a lawsuit attached.\n\nNew file Monday, Wednesday, Saturday.",
+    "cases": [
+      {
+        "no": "CF-001",
+        "tag": "History",
+        "q": "In 1859, a dead pig nearly triggered a war between the United States and Britain over which disputed territory?",
+        "options": [
+          "San Juan Islands",
+          "Falkland Islands",
+          "Aleutian Islands",
+          "Channel Islands"
+        ],
+        "correct": 0,
+        "revealTitle": "Case notes",
+        "revealText": "American farmer Lyman Cutlar shot a British-owned pig for eating his potatoes on San Juan Island, sparking a weeks-long armed standoff between the US and Britain. The dispute wasn't settled until 1872, via arbitration by the German Kaiser, and the pig remains the only casualty.",
+        "source": "HistoryLink.org, The Pig War"
+      },
+      {
+        "no": "CF-002",
+        "tag": "Science",
+        "q": "Why were cane toads introduced into Australia in 1935?",
+        "options": [
+          "To eat cane beetles damaging sugarcane crops",
+          "To be farmed for leather",
+          "To control mosquito populations",
+          "They escaped from a traveling circus"
+        ],
+        "correct": 0,
+        "revealTitle": "Case notes",
+        "revealText": "About a hundred cane toads were released in Queensland to control cane beetles ruining sugarcane fields. The toads couldn't reach the beetles up on the stalks, so they ate everything else instead, bred into the hundreds of millions, and became one of Australia's worst invasive species.",
+        "source": "Australian Museum, Cane Toad"
+      },
+      {
+        "no": "CF-003",
+        "tag": "Art",
+        "q": "In Bosch's Garden of Earthly Delights, where did a sinner carry real musical notation that was later transcribed and performed?",
+        "options": [
+          "His buttocks",
+          "His forehead",
+          "His tongue",
+          "His robe"
+        ],
+        "correct": 0,
+        "revealTitle": "Case notes",
+        "revealText": "In the painting's hell panel, a man lies face down with musical notes painted across his bare backside. In 2014, music student Amelia Hamrick transcribed the notation, and the resulting piece went viral online as the five hundred year old butt song from hell.",
+        "source": "The Independent, A 500-Year-Old Piece of Butt Music"
+      },
+      {
+        "no": "CF-004",
+        "tag": "History combined with Science",
+        "q": "Why did early 20th century watch dial painters routinely lick and shape their paintbrushes with their lips?",
+        "options": [
+          "To keep a fine point for painting glowing radium numbers",
+          "To taste-test the paint batch",
+          "To clean bristles between colors",
+          "It was a company good luck ritual"
+        ],
+        "correct": 0,
+        "revealTitle": "Case notes",
+        "revealText": "Workers at factories like US Radium Corporation painted watch dials with radium paint and were trained to point their brushes with their lips for precision. This caused severe radium poisoning and jaw necrosis, and lawsuits led by painters such as Grace Fryer helped reshape American workplace safety law.",
+        "source": "Kate Moore, The Radium Girls"
+      }
+    ],
+    "bytes": 4733430
   }
 ]
