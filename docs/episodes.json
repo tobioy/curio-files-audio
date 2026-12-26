@@ -3254,5 +3254,79 @@
       }
     ],
     "bytes": 4733430
+  },
+  {
+    "date": "2026-12-26",
+    "label": "Saturday, December 26",
+    "facts_used": [
+      "operation_mincemeat_corpse_deception_1943",
+      "mary_toft_rabbit_hoax_1726",
+      "platypus_specimen_hoax_scissors_1799",
+      "rembrandt_night_watch_vandalism_attacks"
+    ],
+    "script": "Smart people get fooled all the time, that is the dirty secret of this episode, and the fooling usually involves something a little bit rotten, a little bit furry, or a little bit sharp.\n\nStart with a dead man in a trench coat floating off the coast of Spain in 1943. His name, while he lived, was Glyndwr Michael, a homeless Welshman who died after swallowing rat poison in a London warehouse. British intelligence took his unclaimed body, dressed him as a fictional Major William Martin, chained a briefcase to his wrist stuffed with fake invasion plans, and dropped him from a submarine for Spanish fishermen to find. The Spanish, friendly with the Nazis, passed the papers along, the Germans swallowed the lie whole, and they shifted troops away from Sicily just in time for the real Allied invasion to land there almost unopposed. A homeless man's corpse helped win a war, which is either the saddest or the most useful afterlife anyone has ever had.\n\nTwo centuries earlier, a different kind of planted evidence fooled the smartest men in England. In 1726, a Surrey woman named Mary Toft began producing rabbit parts, legs, heads, whole skinned bodies, claiming they emerged from her own womb. Royal surgeon Nathanael St Andre examined her and declared it genuine, King George the First's own physician got involved, London went rabbit mad, pamphlets flew. Eventually a porter was caught sneaking a rabbit into her room and the whole scheme collapsed, Mary confessed to stuffing animal parts inside herself with help from family members. The men with the fanciest credentials in the land had been outsmarted by a woman with a dead rabbit and a lot of nerve.\n\nMeanwhile, nature was busy preparing its own practical joke. When a stuffed platypus specimen arrived in London in 1799, naturalist George Shaw took one look at the duck bill stitched onto a furry beaver body and assumed Chinese taxidermists had pranked the sailors who sold it. He actually took scissors to the pelt looking for stitches, convinced it was a hoax, and you can still see the scissor marks on that original specimen today. The joke, it turned out, was on him, the platypus was real, and real in ways that got weirder. Males carry venomous spurs on their hind legs capable of delivering pain so severe it has dropped grown men and disabled hunting dogs for days, no stitches required, nature simply decided that a duck bill wasn't enough commitment to the bit.\n\nAnd sometimes the deception isn't a trick at all, just a blade in the hands of someone unwell. Rembrandt's Night Watch has survived being attacked with a knife in 1911, slashed with a bread knife by a disturbed former schoolteacher in 1975 who left three long gashes across the canvas, and doused with acid by another attacker in 1990. Restorers pieced the painting back together each time, and it now hangs behind reinforced glass at the Rijksmuseum, a four hundred year old crowd scene that has survived more violence than most battlefields.\n\nSo there it is, a corpse that fooled an army, a rabbit that fooled a king's doctor, a mammal that fooled a museum scientist with his own scissors, and a painting that simply refused to stay fooled by anyone trying to end it. Confidence, it turns out, beats credentials every single time, which should worry all of us slightly more than it does.\n\nNew file Monday, Wednesday, Saturday.",
+    "cases": [
+      {
+        "no": "CF-001",
+        "tag": "History",
+        "q": "In 1943, British intelligence dressed a corpse as a fictional British officer and floated him off Spain with fake invasion plans. Whose real body did they use?",
+        "options": [
+          "A hanged convict",
+          "Glyndwr Michael, a homeless man who died of rat poison",
+          "A soldier killed in a training accident",
+          "An actor who faked his own death"
+        ],
+        "correct": 1,
+        "revealTitle": "Case notes",
+        "revealText": "Operation Mincemeat used the unclaimed body of Glyndwr Michael, fitted out as Major William Martin with a briefcase of fake papers. Spanish authorities passed the documents to the Germans, who shifted troops away from Sicily, the actual invasion target. The dead man never knew he outranked most living soldiers in usefulness.",
+        "source": "Ben Macintyre, Operation Mincemeat"
+      },
+      {
+        "no": "CF-002",
+        "tag": "Art",
+        "q": "What weapon did a disturbed former schoolteacher use to slash Rembrandt's The Night Watch in 1975?",
+        "options": [
+          "An axe",
+          "A bread knife",
+          "A pair of scissors",
+          "A hammer"
+        ],
+        "correct": 1,
+        "revealTitle": "Case notes",
+        "revealText": "In 1975 William de Rijk attacked the four hundred year old painting with a bread knife, cutting three long gashes before being stopped. Restorers spent years repairing it, and the painting now hangs behind reinforced glass. It had already survived a knife attack in 1911 and would later face an acid attack in 1990.",
+        "source": "Rijksmuseum, official painting history"
+      },
+      {
+        "no": "CF-003",
+        "tag": "Science",
+        "q": "When British naturalists first received a stuffed platypus specimen in 1799, what did scientist George Shaw do, suspecting a hoax?",
+        "options": [
+          "Boiled it to test for glue",
+          "Took scissors to it, searching for stitches",
+          "Mailed it straight back to Australia",
+          "Shot it again to check for hidden wires"
+        ],
+        "correct": 1,
+        "revealTitle": "Case notes",
+        "revealText": "George Shaw assumed someone had sewn a duck bill onto a mammal and literally snipped at the pelt looking for seams. The scissor marks are still visible on the original specimen today. The platypus was real, and later turned out to also deliver venom through spurs on the males' hind legs.",
+        "source": "Natural History Museum London, specimen records"
+      },
+      {
+        "no": "CF-004",
+        "tag": "History",
+        "q": "In 1726, Mary Toft convinced England's royal surgeons that she had given birth to what?",
+        "options": [
+          "A two headed calf",
+          "A litter of rabbits",
+          "A nest of snakes",
+          "A set of kittens"
+        ],
+        "correct": 1,
+        "revealTitle": "Case notes",
+        "revealText": "Mary Toft produced rabbit parts claiming they came from her own body, fooling royal surgeon Nathanael St Andre and sparking a national obsession. A porter was eventually caught smuggling a rabbit into her room, and she confessed the whole thing was staged. London's top medical minds had been outfoxed by a woman and a dead rabbit.",
+        "source": "Royal College of Physicians, archival pamphlets on the Toft case"
+      }
+    ],
+    "bytes": 4213489
   }
 ]
