@@ -3328,5 +3328,79 @@
       }
     ],
     "bytes": 4213489
+  },
+  {
+    "date": "2026-12-28",
+    "label": "Monday, December 28",
+    "facts_used": [
+      "great_emu_war_1932",
+      "tardigrades_survive_space_vacuum_2007",
+      "wood_frog_freeze_thaw_survival",
+      "caravaggio_murder_flee_rome_1606"
+    ],
+    "script": "There is a very short list of things that have looked death in the eye and simply declined the appointment, and today's four belong on it, scattered across a dusty Australian paddock, the vacuum of outer space, a frozen Canadian pond, and a blood-slicked street in Rome.\n\nStart with the paddock. In 1932, Western Australian wheat farmers were losing their minds and their crops to twenty thousand emus who had wandered in from the outback like they owned the place. So the government, in a decision that still reads like satire, sent actual soldiers with actual machine guns to solve a bird problem. Major Meredith and his men set up an ambush, fired on a mob of fifty emus, and watched them scatter into smaller groups that moved faster than the trucks chasing them. The birds took hits and kept running. After a week of wasted ammunition and almost no dead emus, the army quietly packed up and left the farmers to sort it out themselves. Somewhere a bird historian is still laughing.\n\nNow drift upward, past the atmosphere entirely, to 2007, when the European Space Agency strapped a crate of tardigrades to the outside of a satellite and launched them into raw space. No suit, no shielding, just naked vacuum, freezing cold, and a firehose of solar radiation for ten straight days. Tardigrades are barely visible, built like armored gummy bears, and biologically they should have turned to dust. Instead most of them came back to Earth, rehydrated, got up, and went on with their tiny lives, some even laying eggs that hatched normally. It remains the most unbothered reaction to near-certain death that science has on record.\n\nBack on solid, frozen ground, the wood frog is quietly performing its own miracle every winter in ponds across North America. As temperatures drop, this frog does not burrow deep or produce its own antifreeze chemical glamour, it does something stranger, it lets itself freeze. Ice crystals fill its body cavity, its heart stops, its lungs stop, by every normal definition it is dead. What keeps it from shattering at the cellular level is a flood of glucose the frog pumps into its own cells right before the freeze, acting like packing material so ice forms everywhere except inside, where it would do real damage. Spring arrives, the ice melts, and the frog's heart restarts on its own schedule, no defibrillator required, and it just hops away.\n\nThen there is Caravaggio, who did not survive through biology but through sheer bullheaded refusal to stop working. In 1606 he killed a man named Ranuccio Tomassoni in a Roman street fight, the kind of brawl that in most stories ends a life, not just a career. Caravaggio fled with a death sentence hanging over him, bouncing between Naples, Malta, and Sicily, painting some of his most haunting religious works while actively hiding from assassins and the law. He spent his final years as a fugitive artist, chasing a papal pardon that was reportedly on its way when he died under circumstances nobody has ever fully explained.\n\nLine these four up and you get the same stubborn message delivered by birds, microscopic tardigrades, pond frogs, and one furious Italian painter, which is that survival rarely looks dignified from the outside. It looks like scattering under gunfire, drying out in the void, stopping your own heart on purpose, or running from the law with wet paint still on your hands. None of it is clean, all of it is true, and all of it worked, at least for a while.\n\nNew file Monday, Wednesday, Saturday.",
+    "cases": [
+      {
+        "no": "CF-001",
+        "tag": "History",
+        "q": "In 1932 Australia sent soldiers with machine guns against which enemy that effectively won the fight?",
+        "options": [
+          "A flock of emus",
+          "A herd of kangaroos",
+          "A swarm of locusts",
+          "A pack of dingoes"
+        ],
+        "correct": 0,
+        "revealTitle": "Case notes",
+        "revealText": "Western Australian farmers begged for help against emus wrecking wheat fields, so the army sent Major Meredith and his Lewis guns. The emus scattered into small fast groups, shrugged off the gunfire, and the soldiers withdrew after a week having barely dented the population.",
+        "source": "Australian War Memorial, Great Emu War campaign records, 1932"
+      },
+      {
+        "no": "CF-002",
+        "tag": "Science",
+        "q": "In 2007, scientists exposed which tiny animal to the open vacuum of space without any protection?",
+        "options": [
+          "Tardigrades",
+          "Fruit flies",
+          "Roundworms",
+          "Ants"
+        ],
+        "correct": 0,
+        "revealTitle": "Case notes",
+        "revealText": "The European Space Agency's FOTON-M3 mission left tardigrades exposed to vacuum, extreme cold, and solar radiation for ten days with zero shielding. Most survived, rehydrated back on Earth, and some went on to reproduce normally.",
+        "source": "European Space Agency, FOTON-M3 TARDIS experiment, Jonsson et al., Current Biology, 2008"
+      },
+      {
+        "no": "CF-003",
+        "tag": "Science",
+        "q": "Which frog can freeze solid all winter, with its heart and breathing completely stopped, then thaw back to life?",
+        "options": [
+          "Wood frog",
+          "Poison dart frog",
+          "Bullfrog",
+          "Tree frog"
+        ],
+        "correct": 0,
+        "revealTitle": "Case notes",
+        "revealText": "The wood frog floods its own cells with glucose before winter so ice forms around the cells rather than inside them, letting its body freeze solid while heart and lungs stop entirely. Come spring it thaws and its heart restarts on its own.",
+        "source": "Dr. Kenneth Storey, Carleton University, research on Rana sylvatica freeze tolerance"
+      },
+      {
+        "no": "CF-004",
+        "tag": "Art",
+        "q": "Which Baroque painter fled Rome in 1606 after killing a man in a street fight, and kept painting while on the run?",
+        "options": [
+          "Caravaggio",
+          "Artemisia Gentileschi",
+          "Peter Paul Rubens",
+          "Nicolas Poussin"
+        ],
+        "correct": 0,
+        "revealTitle": "Case notes",
+        "revealText": "Caravaggio killed Ranuccio Tomassoni in a brawl and spent his final years fleeing a death sentence across Naples, Malta, and Sicily, producing major works the entire time. He died under murky circumstances just before a papal pardon reportedly reached him.",
+        "source": "Andrew Graham-Dixon, Caravaggio: A Life Sacred and Profane, 2010"
+      }
+    ],
+    "bytes": 4531556
   }
 ]
