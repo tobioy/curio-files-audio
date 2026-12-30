@@ -3402,5 +3402,79 @@
       }
     ],
     "bytes": 4531556
+  },
+  {
+    "date": "2026-12-30",
+    "label": "Wednesday, December 30",
+    "facts_used": [
+      "dancing_plague_1518_strasbourg",
+      "pistol_shrimp_cavitation_heat",
+      "duchamp_fountain_urinal_1917",
+      "crab_nebula_supernova_1054_chinese_astronomers"
+    ],
+    "script": "Some things in this universe simply cannot stay quiet. They pop, they flash, they boogie right off the rails of common sense, and today we are chasing four of them across five centuries and several thousand light years. Start in Strasbourg, July 1518. A woman named Frau Troffea steps into the street and starts dancing. Not at a party. Not to music. She just dances, for days, until her feet bleed, and then the truly alarming part happens, other people start joining her. Within a month something like four hundred citizens are dancing uncontrollably, some reportedly dropping dead from exhaustion and heart failure, while the city council, genuinely trying to help, hires musicians and builds a stage, because the medical wisdom of the day said the cure for compulsive dancing was more dancing. It did not work. Historians still argue over the cause, stress, ergot poisoning, mass psychogenic illness, but the city records are blunt and real, and the dancing plague remains one of history's great unsolved group freak outs. Now shrink down, way down, to a creature with a claw built like a tiny gun. The pistol shrimp snaps that claw shut so fast it creates a cavitation bubble in the water, a pocket of near vacuum that collapses with such violent speed the shrimp effectively produces a sonic boom underwater, loud enough to stun or kill small fish. But here is the part that sounds made up and isn't, when that bubble collapses, the implosion briefly generates heat approaching the temperature of the surface of the sun, for a flash too short and too small for us to feel, but real enough that physicists measured it and published it, because apparently evolution decided a crustacean deserved a weapon that borrows a little bit of stellar physics. From underwater explosions to an explosion in an art gallery's sense of dignity. In 1917 a man under the name R. Mutt submits a porcelain urinal, tipped on its back, signed in black paint, to the Society of Independent Artists in New York, a show that proudly advertised it would accept anything any artist sent in exchange for the fee. The urinal gets rejected anyway, quietly removed, and photographed once before vanishing, yet it is now treated as one of the most influential artworks of the twentieth century, because the man behind R. Mutt was Marcel Duchamp, and his point was precisely that rejection, that the gatekeepers who claimed total openness still could not stomach a toilet fixture calling itself sculpture. And while all of that was happening on earth, down to the second, up above us something had already gone off bigger than anything on this list. In the year 1054, astronomers working for the Song dynasty court in China logged a new star blazing in the sky, so bright it was visible in daylight for twenty three days and stayed visible at night for nearly two years before fading. They had just watched a star die, a supernova, and the wreckage of that explosion is still expanding outward right now, nine thousand years later as seen from Earth, as the frantic, glowing tangle we call the Crab Nebula, studied today by telescopes that owe their very target list to a handful of court scribes with ink brushes and very good eyesight. A woman who could not stop dancing, a shrimp that borrows sunlight to kill, a urinal that embarrassed the art world into greatness, and a star that died so loudly it is still being watched today. Different centuries, same stubborn truth, sometimes the universe, and the people and animals and artists in it, simply will not stay quiet, and we are lucky someone always writes it down. New file Monday, Wednesday, Saturday.",
+    "cases": [
+      {
+        "no": "CF-001",
+        "tag": "History",
+        "q": "In Strasbourg in 1518, what public health crisis baffled officials for weeks?",
+        "options": [
+          "A woman started dancing uncontrollably and hundreds of others joined, with some reportedly dying",
+          "A sudden outbreak of mass laughter shut down the city",
+          "Residents began sleepwalking through the streets nightly",
+          "A wave of fainting spread through the marketplace"
+        ],
+        "correct": 0,
+        "revealTitle": "Case notes",
+        "revealText": "Frau Troffea began dancing in the street and within a month roughly four hundred people had joined her, some collapsing from exhaustion. City officials, misreading the cause, hired musicians to encourage more dancing as a cure. The event is documented in physician and city council records from the time.",
+        "source": "John Waller, A Time to Dance, A Time to Die"
+      },
+      {
+        "no": "CF-002",
+        "tag": "Science",
+        "q": "What happens when a pistol shrimp snaps its claw shut?",
+        "options": [
+          "It creates a collapsing cavitation bubble that briefly reaches heat near the sun's surface temperature",
+          "It releases a cloud of ink to blind predators",
+          "It electrocutes nearby fish with a mild current",
+          "It inflates its claw like a balloon to scare off threats"
+        ],
+        "correct": 0,
+        "revealTitle": "Case notes",
+        "revealText": "The claw snap forms a vacuum bubble that collapses so violently it produces a loud shockwave strong enough to stun prey. Physicists measured the collapse briefly generating temperatures approaching those on the sun's surface, a finding published after high speed imaging of the snap.",
+        "source": "Lohse et al, Nature, Science journal reporting on snapping shrimp cavitation"
+      },
+      {
+        "no": "CF-003",
+        "tag": "Art",
+        "q": "What did Marcel Duchamp submit under the pseudonym R. Mutt to a 1917 New York exhibition that advertised open submissions?",
+        "options": [
+          "A porcelain urinal titled Fountain",
+          "A blank canvas titled Nothing",
+          "A bicycle wheel mounted on a stool",
+          "A photograph of a Paris sewer grate"
+        ],
+        "correct": 0,
+        "revealTitle": "Case notes",
+        "revealText": "Despite the Society of Independent Artists promising to accept any submission, Duchamp's signed urinal was quietly rejected and removed from view. It was photographed once before disappearing, yet it later became one of the most cited artworks in modern art history.",
+        "source": "Calvin Tomkins, Duchamp, A Biography"
+      },
+      {
+        "no": "CF-004",
+        "tag": "History and Science",
+        "q": "What did Song dynasty court astronomers record in the sky in the year 1054?",
+        "options": [
+          "A new star so bright it was visible in daylight, now known as the Crab Nebula's supernova",
+          "A comet that returned every seventy six years",
+          "An eclipse that darkened the sky for a full day",
+          "A meteor shower that lasted an entire season"
+        ],
+        "correct": 0,
+        "revealTitle": "Case notes",
+        "revealText": "Chinese court astronomers logged a brilliant new star visible in daylight for over three weeks and at night for nearly two years. That explosion's remnant is the Crab Nebula, still expanding and still studied by astronomers today.",
+        "source": "Records of the Song Shi, as analyzed by modern astronomers including those at NASA and the Royal Astronomical Society"
+      }
+    ],
+    "bytes": 4634792
   }
 ]
