@@ -3476,5 +3476,79 @@
       }
     ],
     "bytes": 4634792
+  },
+  {
+    "date": "2027-01-02",
+    "label": "Saturday, January 2",
+    "facts_used": [
+      "defenestration_of_prague_1618",
+      "axolotl_limb_regeneration",
+      "vermeer_girl_pearl_earring_tronie",
+      "bombardier_beetle_chemical_spray"
+    ],
+    "script": "Some stories are about falling. Some are about coming back. Today's four facts are both, starting with a window in Prague Castle in the year 1618. Two Catholic officials and their secretary had a very bad meeting with some furious Protestant nobles, and the meeting ended the way these things apparently ended back then, with the men being physically picked up and thrown out a seventy foot window. No ropes, no negotiation, just gravity. And yet all three men got up and walked away. Catholic writers at the time insisted angels caught them. Protestant writers insisted it was simply a very large, very soft pile of manure sitting in the moat below, cushioning the landing in the least dignified way imaginable. Either way, that one shove out a window helped light the fuse on the Thirty Years War, one of the deadliest conflicts in European history, all because a meeting went badly and somebody owned a window. Falling and surviving, it turns out, is a surprisingly reliable party trick if you've got the right cushion. The bombardier beetle skips the cushion and goes straight to offense. When a predator grabs one, internal glands mix two chemicals in a reaction chamber inside its own abdomen, and the reaction is so violent it produces a spray that comes out at roughly the boiling point of water, aimed with frightening accuracy at whatever is currently trying to eat it. Ants, frogs, even curious scientists with forceps have all been on the receiving end of a tiny, furious insect essentially firing a boiling water gun out of its own backside. It's chemistry as self-defense, cooked fresh, on demand, no oven required. Meanwhile, somewhere in a tank in an axolotl's world, getting hurt isn't even a crisis, it's basically Tuesday. Lose a leg, it grows back, complete with bone, muscle, and nerves, no scar tissue, no drama. Lose part of the tail, same story. Researchers have even documented axolotls regenerating portions of damaged brain tissue and spinal cord, stitching themselves back into something close to whole again. While most animals treat injury as the beginning of the end, the axolotl treats it as a rough draft. It just starts over, and somehow that's less exhausting than healing the human way, with scabs and complaining. And then there's the girl with the pearl earring, staring out of Vermeer's canvas with an expression people have spent centuries trying to decode, as if she's about to say something devastating. Here's the twist though, she was never a specific person at all. Art historians classify the painting as a tronie, a Dutch genre of the period built around an imagined face, an exaggerated expression, a costume, a study in light and mood rather than a commissioned portrait of someone real. There was no duchess, no secret lover, no name attached to that turban and that earring. It's an invented face so convincing that audiences have spent four hundred years inventing a biography for someone who was never actually alive to have one. Four very different scenes, a battered diplomat standing up out of a dung heap, a beetle turning its own body into a tiny cannon, a salamander shrugging off dismemberment like it's nothing, and a painted face that fooled the world into thinking it had a past. None of them ended where you'd expect. The men should have died, the beetle should have been lunch, the axolotl should have limped along missing a limb forever, and the girl should have had a name. Instead each one bent the story sideways, which is basically the whole appeal of history and science and art once you actually look closely, nothing ever goes quite the way the first draft suggested. New file Monday, Wednesday, Saturday.",
+    "cases": [
+      {
+        "no": "CF-001",
+        "tag": "History",
+        "q": "In 1618, Protestant nobles threw Catholic officials out of a window at Prague Castle from about seventy feet up. The officials survived, and one popular explanation credits their landing in what?",
+        "options": [
+          "A pile of manure",
+          "A haystack",
+          "A frozen lake",
+          "A market stall of cloth"
+        ],
+        "correct": 0,
+        "revealTitle": "Case notes",
+        "revealText": "Three men went out the window and all three walked away. Catholics called it angels, Protestants called it a convenient manure pile in the moat below. Either way, the Defenestration of Prague helped kick off the Thirty Years War.",
+        "source": "Britannica, Defenestration of Prague"
+      },
+      {
+        "no": "CF-002",
+        "tag": "Science",
+        "q": "Axolotls are famous for regenerating lost limbs and tails, but researchers have also documented them regenerating damaged portions of what other body part, without scarring?",
+        "options": [
+          "Brain tissue",
+          "Eyeballs",
+          "Teeth enamel",
+          "Liver only"
+        ],
+        "correct": 0,
+        "revealTitle": "Case notes",
+        "revealText": "Axolotls can regrow limbs, jaws, spinal cord, and even parts of injured brain tissue, reassembling structure with no scar left behind. Scientists study them hard because most animals, including us, just can't do this trick.",
+        "source": "Smithsonian Magazine, axolotl regeneration coverage"
+      },
+      {
+        "no": "CF-003",
+        "tag": "Art",
+        "q": "Vermeer's Girl with a Pearl Earring is not actually a portrait of a real identifiable woman. Art historians classify it as what type of painting?",
+        "options": [
+          "A tronie",
+          "A vanitas",
+          "A memento mori",
+          "An altarpiece"
+        ],
+        "correct": 0,
+        "revealTitle": "Case notes",
+        "revealText": "A tronie is a Dutch genre built around an invented face, costume, and expression rather than a specific sitter. There was no name, no duchess, no secret biography, just Vermeer studying light on an imagined face.",
+        "source": "Mauritshuis Museum, collection notes on Girl with a Pearl Earring"
+      },
+      {
+        "no": "CF-004",
+        "tag": "Science",
+        "q": "When attacked, the bombardier beetle sprays predators with a defensive chemical blast that reaches roughly what temperature?",
+        "options": [
+          "100 degrees Celsius, boiling point",
+          "50 degrees Celsius",
+          "150 degrees Celsius",
+          "30 degrees Celsius"
+        ],
+        "correct": 0,
+        "revealTitle": "Case notes",
+        "revealText": "The beetle mixes two chemicals in an internal chamber, triggering a reaction hot enough to hit the boiling point of water, fired out with pinpoint aim at whatever grabbed it. It is essentially a built in chemistry lab used purely for revenge.",
+        "source": "BBC Earth, bombardier beetle defense mechanism coverage"
+      }
+    ],
+    "bytes": 4512748
   }
 ]
